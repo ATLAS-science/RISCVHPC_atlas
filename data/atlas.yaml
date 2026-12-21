@@ -1,0 +1,21 @@
+# Settings of the RISC-V HPC atlas. Read by tools/build_atlas.py.
+id: riscvhpc
+short: "RISC-V HPC"
+name: "International Workshop on RISC-V for HPC"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/RISCVHPC_atlas
+site: https://zebozebo702.github.io/RISCVHPC_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at RISC-V HPC, the International Workshop on RISC-V for HPC:
+  a workshop on using the open RISC-V processor design in supercomputers. It began in 2023 with ISC in Hamburg and has met three times a year since: with HPC Asia in January, ISC in the spring and SC in November.
+  It met with bigger conferences, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the editions at HPC Asia (2024-2026) and at ISC and SC 2026, the talks of several years, and the session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

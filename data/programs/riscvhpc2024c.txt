@@ -1,0 +1,14 @@
+# RISC-V HPC 2024 (5th RISC-V HPC), held with SC 2024
+# source: https://sc24.supercomputing.org (programme pages); dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited Why I chose to build Esperanto's AI and HPC accelerator around RISC-V | Dave Ditzel
+@talk Vendor talk: InspireSemi | Doug Norton
+@talk Vendor talk: Tenstorrent | Felix Leclair
+@talk HPC from the RISC-V International perspective | Jeff Scheel
+@talk Vendor talk: E4 Computer Engineering | Daniele Gregori {Daniele Gregori Dblpbfbxichb}
+Development of Fedora Linux Distribution for RISC-V (RV64G) Architecture | Surendra Billa {Surendra Billa Dblpdjfxdbac}; Arif Badar {Arif Badar Dblpdjfxcbdi}; Rushikesh Jadhav {Rushikesh Jadhav Dblpdjfxbjhb}; Yogeshwar Sonawane {Yogeshwar Sonawane Dblpiixiifg}; Sanjay Wandhekar {Sanjay Wandhekar Dblpcagxaabb}
+Accelerating stencils on the Tenstorrent Grayskull RISC-V accelerator | Nick Brown {Nick Brown Dblpbcdxgbbhyc}; Ryan Barton {Ryan Barton Dblpcbgxhbjj}
+Preparing for HPC on RISC-V: Examining Vectorization and Distributed Performance of an Astrophysics Application with HPX and Kokkos | Patrick Diehl {Patrick Diehl Dblpbihxagic}; Panagiotis Syskakis {Panagiotis Syskakis Dblpdiaxjbgf}; Gregor Daiß {Gregor Daiß Dblpcbjxidej}; Steven R. Brandt {Steven R. Brandt Dblpibxifhg}; Alireza Kheirkhahan {Alireza Kheirkhahan Dblpccixhhda}; Srinivas Yadav Singanaboina {Srinivas Yadav Singanaboina Dblpdajxegcj}; Dominic Marcello {Dominic Marcello Dblpcbjxibid}; Chris Taylor {Chris Taylor Dblpjbxdeic}; John Leidel {John Leidel Dblpbcjxffdb}; Hartmut Kaiser {Hartmut Kaiser Dblpgdxgdhj}
+Web-Based Simulator of Superscalar RISC-V Processors | Jirí Jaros {Jirí Jaros Dblpbdxccja}; Michal Majer {Michal Majer Dblpdjdxdjgh}; Jakub Horky {Jakub Horky Dblpdjdxddeb}; Jan Vavra {Jan Vavra Dblpdjcxjgeb}
+Top-Down Microarchitecture Analysis Approximation Based on Performance Counter Architecture for SiFive RISC-V Processors | Chan-Yu Mou {Chan-Yu Mou Dblpdjfxcfbb}; Chao-Chieh Hsiao {Chao-Chieh Hsiao Dblpdjfxciec}; Jerry Chou {Jerry Chou Dblpiaxjiid}

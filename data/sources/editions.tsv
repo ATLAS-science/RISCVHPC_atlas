@@ -1,0 +1,9 @@
+# One row per edition of RISC-V HPC. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2023	1	isc	May 25, 2023	Hamburg, Germany	https://doi.org/10.1007/978-3-031-40843-4
+2	2023	2	sc	November 13, 2023	Denver, Colorado, USA	https://dblp.org/db/conf/sc/index.html
+3	2024	3	hpcasia	January 25, 2024	Nagoya, Japan	https://easychair.org/cfp/RISCV-HPCAsia24
+4	2024	4	isc	May 16, 2024	Hamburg, Germany	https://doi.org/10.1007/978-3-031-73716-9
+5	2024	5	sc	November 2024	Atlanta, Georgia, USA	https://dblp.org/db/conf/sc/index.html
+6	2025	7	isc	June 13, 2025	Hamburg, Germany	https://doi.org/10.1007/978-3-032-07612-0
+7	2025	8	sc	November 2025	St. Louis, Missouri, USA	https://dblp.org/db/conf/sc/index.html
