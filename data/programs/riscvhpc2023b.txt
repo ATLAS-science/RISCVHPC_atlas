@@ -1,0 +1,10 @@
+# RISC-V HPC 2023 (2nd RISC-V HPC), held with SC 2023
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Is RISC-V ready for HPC prime-time: Evaluating the 64-core Sophon SG2042 RISC-V CPU | Nick Brown {Nick Brown Dblpbcdxgbbhyc}; Maurice Jamieson {Maurice Jamieson Dblpcfjxabih}; Joseph K. L. Lee {Joseph K. L. Lee Dblpdefxcffg}; Paul Wang {Paul Wang Dblpeaxejbi}
+Evaluating HPX and Kokkos on RISC-V using an astrophysics application Octo-Tiger | Patrick Diehl {Patrick Diehl Dblpbihxagic}; Gregor Daiß {Gregor Daiß Dblpcbjxidej}; Steven R. Brandt {Steven R. Brandt Dblpibxifhg}; Alireza Kheirkhahan {Alireza Kheirkhahan Dblpccixhhda}; Hartmut Kaiser {Hartmut Kaiser Dblpgdxgdhj}; Christopher Taylor {Christopher Taylor Dblpcgxbeja}; John Leidel {John Leidel Dblpbcjxffdb}
+Challenges and Opportunities in the Co-design of Convolutions and RISC-V Vector Processors | Sonia Rani Gupta {Sonia Rani Gupta Dblpddgxgjde}; Nikela Papadopoulou {Nikela Papadopoulou Dblpbhaxcbjd}; Miquel Pericàs {Miquel Pericàs Dblpcjxfddf}
+Automatic Generation of Micro-kernels for Performance Portability of Matrix Multiplication on RISC-V Vector Processors | Francisco D. Igual {Francisco D. Igual Dblpiixfab}; Luis Piñuel {Luis Piñuel Dblpejxbjgh}; Sandra Catalán {Sandra Catalán Dblpbdfxabib}; Héctor Martínez {Héctor Martínez Dblpeaxjifeyc}; Adrián Castelló {Adrián Castelló Dblpbfexhjgg}; Enrique S. Quintana-Ortí {Enrique S. Quintana-Ortí Dblpchxhig}
+Short Reasons for Long Vectors in HPC CPUs: A Study Based on RISC-V | Pablo Vizcaino {Pablo Vizcaino Dblpcgfxdegd}; Georgios Ieronymakis {Georgios Ieronymakis Dblpcfgxgidj}; Nikolaos Dimou {Nikolaos Dimou Dblpcdexbeib}; Vassilis Papaefstathiou {Vassilis Papaefstathiou Dblpjbxebcb}; Jesús Labarta {Jesús Labarta Dblpihxejde}; Filippo Mantovani {Filippo Mantovani Dblpiixfjfc}
+An Empirical Comparison of the RISC-V and AArch64 Instruction Sets | Daniel Weaver {Daniel Weaver Dblpbixfjee}; Simon McIntosh-Smith {Simon McIntosh-Smith Dblpbfxifga}

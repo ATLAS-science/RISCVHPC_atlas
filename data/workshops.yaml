@@ -1,0 +1,21 @@
+# All RISC-V HPC workshops. Each was held together with a bigger conference (host): sc = SC (International Conference for High Performance Computing, Networking, Storage and Analysis), isc = ISC (ISC High Performance, the International Supercomputing Conference), hpcasia = HPC Asia (International Conference on High Performance Computing in Asia-Pacific Region).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (none = held on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2023, dates: "May 25, 2023", place: "Hamburg, Germany", web: "https://doi.org/10.1007/978-3-031-40843-4", program: "riscvhpc2023.txt", checked: true, host: isc}   # 1st RISC-V HPC
+- {n: 2, year: 2023, dates: "November 13, 2023", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/index.html", program: "riscvhpc2023b.txt", checked: true, host: sc}   # 2nd RISC-V HPC
+- {n: 3, year: 2024, dates: "January 25, 2024", place: "Nagoya, Japan", web: "https://easychair.org/cfp/RISCV-HPCAsia24", program: "", checked: false, host: hpcasia}   # 3rd RISC-V HPC
+- {n: 4, year: 2024, dates: "May 16, 2024", place: "Hamburg, Germany", web: "https://doi.org/10.1007/978-3-031-73716-9", program: "riscvhpc2024b.txt", checked: true, host: isc}   # 4th RISC-V HPC
+- {n: 5, year: 2024, dates: "November 2024", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sc/index.html", program: "riscvhpc2024c.txt", checked: true, host: sc}   # 5th RISC-V HPC
+- {n: 6, year: 2025, dates: "June 13, 2025", place: "Hamburg, Germany", web: "https://doi.org/10.1007/978-3-032-07612-0", program: "riscvhpc2025.txt", checked: true, host: isc}   # 7th RISC-V HPC
+- {n: 7, year: 2025, dates: "November 2025", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/index.html", program: "riscvhpc2025b.txt", checked: true, host: sc}   # 8th RISC-V HPC
