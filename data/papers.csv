@@ -1,52 +1,52 @@
-edition,year,kind,title,people,session,programme
-1,2023,paper,Test-Driving RISC-V Vector Hardware for HPC,Joseph K. L. Lee; Maurice Jamieson; Nick Brown; Ricardo Jesus,,riscvhpc2023.txt
-1,2023,paper,Backporting RISC-V Vector Assembly,Joseph K. L. Lee; Maurice Jamieson; Nick Brown,,riscvhpc2023.txt
-1,2023,paper,Functional Testing with STLs: A Step Towards Reliable RISC-V-based HPC Commodity Clusters,Josie E. Rodriguez Condia; Nikolaos Ioannis Deligiannis; Jacopo Sini; Riccardo Cantoro; Matteo Sonza Reorda,,riscvhpc2023.txt
-1,2023,paper,Challenges and Opportunities for RISC-V Architectures Towards Genomics-Based Workloads,Gonzalo Gomez-Sanchez; Aaron Call; Xavier Teruel; Lorena Alonso; Ignasi Moran; Miguel Angel Perez; David Torrents; Josep Lluís Berral,,riscvhpc2023.txt
-1,2023,paper,Optimizations for Very Long and Sparse Vector Operations on a RISC-V VPU: A Work-in-Progress,Gopinath Mahale; Tejas Limbasiya; Muhammad Asad Aleem; Luis A. Plana; Aleksandar Duricic; Alireza Monemi; Xabier Abancens; Teresa Cervero; John D. Davis,,riscvhpc2023.txt
-1,2023,paper,Performance Modelling-Driven Optimization of RISC-V Hardware for Efficient SpMV,Alexandre Rodrigues; Leonel Sousa; Aleksandar Ilic,,riscvhpc2023.txt
-1,2023,paper,Prototyping Reconfigurable RRAM-Based AI Accelerators Using the RISC-V Ecosystem and Digital Twins,Markus Fritscher; Alessandro Veronesi; Andrea Baroni; Jianan Wen; Thorsten Spätling; Mamathamba Kalishettyhalli Mahadevaiah; Norbert Herfurth; Eduardo Pérez; Markus Ulbricht; Marc Reichenbach; Amelie Hagelauer; Milos Krstic,,riscvhpc2023.txt
-1,2023,paper,Optimization of the FFT Algorithm on RISC-V CPUs,Xiang Zhao; Xianyi Zhang; Yiwei Zhang,,riscvhpc2023.txt
-1,2023,paper,Software Development Vehicles to Enable Extended and Early Co-design: A RISC-V and HPC Case of Study,Filippo Mantovani; Pablo Vizcaino; Fabio Banchelli; Marta Garcia-Gasulla; Roger Ferrer; Georgios Ieronymakis; Nikolaos Dimou; Vassilis Papaefstathiou; Jesús Labarta,,riscvhpc2023.txt
-1,2023,paper,Evaluation of HPC Workloads Running on Open-Source RISC-V Hardware,Luc Berger-Vergiat; Suma George Cardwell; Ben Feinberg; Simon D. Hammond; Clayton Hughes; Michael J. Levenhagen; Kevin T. Pedretti,,riscvhpc2023.txt
-1,2023,paper,Accelerating Neural Networks Using Open Standard Software on RISC-V,Kumudha Narasimhan; Mehdi Goli,,riscvhpc2023.txt
-2,2023,paper,Is RISC-V ready for HPC prime-time: Evaluating the 64-core Sophon SG2042 RISC-V CPU,Nick Brown; Maurice Jamieson; Joseph K. L. Lee; Paul Wang,,riscvhpc2023b.txt
-2,2023,paper,Evaluating HPX and Kokkos on RISC-V using an astrophysics application Octo-Tiger,Patrick Diehl; Gregor Daiß; Steven R. Brandt; Alireza Kheirkhahan; Hartmut Kaiser; Christopher Taylor; John Leidel,,riscvhpc2023b.txt
-2,2023,paper,Challenges and Opportunities in the Co-design of Convolutions and RISC-V Vector Processors,Sonia Rani Gupta; Nikela Papadopoulou; Miquel Pericàs,,riscvhpc2023b.txt
-2,2023,paper,Automatic Generation of Micro-kernels for Performance Portability of Matrix Multiplication on RISC-V Vector Processors,Francisco D. Igual; Luis Piñuel; Sandra Catalán; Héctor Martínez; Adrián Castelló; Enrique S. Quintana-Ortí,,riscvhpc2023b.txt
-2,2023,paper,Short Reasons for Long Vectors in HPC CPUs: A Study Based on RISC-V,Pablo Vizcaino; Georgios Ieronymakis; Nikolaos Dimou; Vassilis Papaefstathiou; Jesús Labarta; Filippo Mantovani,,riscvhpc2023b.txt
-2,2023,paper,An Empirical Comparison of the RISC-V and AArch64 Instruction Sets,Daniel Weaver; Simon McIntosh-Smith,,riscvhpc2023b.txt
-4,2024,paper,Preparing to Hit the Ground Running: Adding RISC-V Support to EESSI,Julian Morillo; Caspar van Leeuwen; Bob Dröge; Kenneth Hoste; Lara Peeters; Thomas Röblitz; Alan O'Cais,,riscvhpc2024b.txt
-4,2024,paper,Scaling an Augmented RISC-V Processor Design with High-Level Synthesis,Johannes Schoder; H. Martin Bücker,,riscvhpc2024b.txt
-4,2024,paper,Performance Analysis of BERT on RISC-V Processors with SIMD Units,Héctor Martínez; Sandra Catalán; Carlos García; Francisco D. Igual; Rafael Rodríguez-Sánchez; Adrián Castelló; Enrique S. Quintana-Ortí,,riscvhpc2024b.txt
-4,2024,paper,Integrating RISC-V SIMT and Scalar Cores: Loosely to Tightly Coupled,Sooraj Chetput; Anusuya Nallathambi; Spencer Bowles; Justin Cambridge; Alex Chitsazzadeh; Gagan Gundala; Zengxiang Han; Johnathan Hong; Guilliame Hu; Ronit Nallagatla; Ansh Patel; Khoi Pham; Abinands Ramshanker; Htet Yan; Fangling Zhang; Zach Lagpacan; Clayton Hughes; Kevin T. Pedretti; Mark Johnson; Timothy G. Rogers,,riscvhpc2024b.txt
-4,2024,paper,Performance Characterisation of the 64-Core SG2042 RISC-V CPU for HPC,Nick Brown; Maurice Jamieson,,riscvhpc2024b.txt
-5,2024,invited,Why I chose to build Esperanto's AI and HPC accelerator around RISC-V,Dave Ditzel,,riscvhpc2024c.txt
-5,2024,talk,Vendor talk: InspireSemi,Doug Norton,,riscvhpc2024c.txt
-5,2024,talk,Vendor talk: Tenstorrent,Felix Leclair,,riscvhpc2024c.txt
-5,2024,talk,HPC from the RISC-V International perspective,Jeff Scheel,,riscvhpc2024c.txt
-5,2024,talk,Vendor talk: E4 Computer Engineering,Daniele Gregori,,riscvhpc2024c.txt
-5,2024,paper,Development of Fedora Linux Distribution for RISC-V (RV64G) Architecture,Surendra Billa; Arif Badar; Rushikesh Jadhav; Yogeshwar Sonawane; Sanjay Wandhekar,,riscvhpc2024c.txt
-5,2024,paper,Accelerating stencils on the Tenstorrent Grayskull RISC-V accelerator,Nick Brown; Ryan Barton,,riscvhpc2024c.txt
-5,2024,paper,Preparing for HPC on RISC-V: Examining Vectorization and Distributed Performance of an Astrophysics Application with HPX and Kokkos,Patrick Diehl; Panagiotis Syskakis; Gregor Daiß; Steven R. Brandt; Alireza Kheirkhahan; Srinivas Yadav Singanaboina; Dominic Marcello; Chris Taylor; John Leidel; Hartmut Kaiser,,riscvhpc2024c.txt
-5,2024,paper,Web-Based Simulator of Superscalar RISC-V Processors,Jirí Jaros; Michal Majer; Jakub Horky; Jan Vavra,,riscvhpc2024c.txt
-5,2024,paper,Top-Down Microarchitecture Analysis Approximation Based on Performance Counter Architecture for SiFive RISC-V Processors,Chan-Yu Mou; Chao-Chieh Hsiao; Jerry Chou,,riscvhpc2024c.txt
-6,2025,paper,Streamlining Fedora Linux Distributions for RISC-V: A Scalable and Automated Approach,Surendra Billa; Arif Badar; Rushikesh Jadhav; Yogeshwar Sonawane; Sanjay Wandhekar,,riscvhpc2025.txt
-6,2025,paper,Evaluating RISC-V Processor as an Alternative for High Performance Computing,Aniket P. Garade; Ashish Bisht; Deepika H. V; Haribabu P; S. A. Kumar; S. D. Sudarsan,,riscvhpc2025.txt
-6,2025,paper,Evaluation of RVV-Enabled COTS Platforms with Matrix Multiplication and Exo,Adrián Castelló; Héctor Martínez; Sandra Catalán; Francisco D. Igual; Enrique S. Quintana-Ortí,,riscvhpc2025.txt
-6,2025,paper,Advancing the RISC-V Performance Simulation Ecosystem with Data Prefetching,Luís Crespo; Nuno Neves; Pedro Tomás; Nuno Roma,,riscvhpc2025.txt
-6,2025,paper,RISC-V in HPC: a Look Into Tools for Performance Monitoring,Fabio Banchelli; Rafel Albert Bros Esqueu; Tiago Rocha; Nuno Roma; Pedro Tomás; Nuno Neves; Filippo Mantovani,,riscvhpc2025.txt
-6,2025,paper,Monte Cimone v2: HPC RISC-V Cluster Evaluation and Optimization,Emanuele Venieri; Simone Manoni; Gabriele Ceccolini; Giacomo Madella; Federico Ficarelli; Daniele Gregori; Andrea Acquaviva; Luca Benini; Andrea Bartolini,,riscvhpc2025.txt
-6,2025,paper,"Parallel FFTW on RISC-V: A Comparative Study Including OpenMP, MPI, and HPX",Alexander Strack; Christopher Taylor; Dirk Pflüger,,riscvhpc2025.txt
-6,2025,paper,Exploring Fast Fourier Transforms on the Tenstorrent Wormhole,Nick Brown; Jake Davies; Felix Le Clair,,riscvhpc2025.txt
-7,2025,invited,Cuzco from Open-source to a High Performance Computing CPU Design,Shashank Nemawarkar,,riscvhpc2025b.txt
-7,2025,paper,Is RISC-V ready for High Performance Computing? An evaluation of the Sophon SG2044,Nick Brown,,riscvhpc2025b.txt
-7,2025,paper,Accelerating Gravitational N-Body Simulations Using the RISC-V-Based Tenstorrent Wormhole,Jenny Lynn Almerol; Elisabetta Boella; Mario Spera; Daniele Gregori,,riscvhpc2025b.txt
-7,2025,paper,Enabling the syscall_intercept library for RISC-V,Petar Andric; Ramon Nou; Aaron Call; Guillem Senabre,,riscvhpc2025b.txt
-7,2025,paper,Bridging Simulation and Silicon: A Study of RISC-V Hardware and FireSim Simulation,Atanu Barai; Kamalavasan Kamalakkannan; Patrick Diehl; Maxim Moraru; Jered Dominguez-Trujillo; Howard Pritchard; Nandakishore Santhi; Farzad Fatollahi-Fard; Galen M. Shipman,,riscvhpc2025b.txt
-7,2025,paper,Simulating Hybrid Analog + RISC-V Systems for HPC Applications,Cameron Durbin; Jacob Flores; Thomas Weatherly; Ben Feinberg,,riscvhpc2025b.txt
-7,2025,paper,"Dyninst on the RISC-V: Binary Instrumentation in Support of Performance, Debugging, and Other Tools",Cheng-Hsun Angus He; Ronak Chauhan; James A. Kupsch; Hsuan-Heng Wu; Barton P. Miller,,riscvhpc2025b.txt
-7,2025,paper,RISC-V Vectorization Coverage for HPC: A TSVC-Based Analysis,Hung-Ming Lai; Pei-Hung Lin; Maya B. Gokhale; Ivy Peng; Hiren D. Patel; Jenq-Kuen Lee,,riscvhpc2025b.txt
-7,2025,paper,A RISC-V Vector Extension for Multi-word Arithmetic,Yunhao Lan; Larry Tang; Naifeng Zhang; Youngjin Eum; James C. Hoe; Franz Franchetti,,riscvhpc2025b.txt
-7,2025,paper,Assessing a RISC-V Accelerator for Cross-Section Lookup in Chipyard,Andrew Ledbetter; Kazutomo Yoshii; John R. Tramm,,riscvhpc2025b.txt
-7,2025,paper,IzhiRISC-V - a RISC-V-based Processor with Custom ISA Extension for Spiking Neuron Networks Processing with Izhikevich Neurons,Wiktor Jan Szczerek; Artur Podobas,,riscvhpc2025b.txt
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Test-Driving RISC-V Vector Hardware for HPC,Joseph K. L. Lee; Maurice Jamieson; Nick Brown; Ricardo Jesus,,,riscvhpc2023.txt
+1,2023,paper,Backporting RISC-V Vector Assembly,Joseph K. L. Lee; Maurice Jamieson; Nick Brown,,,riscvhpc2023.txt
+1,2023,paper,Functional Testing with STLs: A Step Towards Reliable RISC-V-based HPC Commodity Clusters,Josie E. Rodriguez Condia; Nikolaos Ioannis Deligiannis; Jacopo Sini; Riccardo Cantoro; Matteo Sonza Reorda,,,riscvhpc2023.txt
+1,2023,paper,Challenges and Opportunities for RISC-V Architectures Towards Genomics-Based Workloads,Gonzalo Gomez-Sanchez; Aaron Call; Xavier Teruel; Lorena Alonso; Ignasi Moran; Miguel Angel Perez; David Torrents; Josep Lluís Berral,,,riscvhpc2023.txt
+1,2023,paper,Optimizations for Very Long and Sparse Vector Operations on a RISC-V VPU: A Work-in-Progress,Gopinath Mahale; Tejas Limbasiya; Muhammad Asad Aleem; Luis A. Plana; Aleksandar Duricic; Alireza Monemi; Xabier Abancens; Teresa Cervero; John D. Davis,,,riscvhpc2023.txt
+1,2023,paper,Performance Modelling-Driven Optimization of RISC-V Hardware for Efficient SpMV,Alexandre Rodrigues; Leonel Sousa; Aleksandar Ilic,,,riscvhpc2023.txt
+1,2023,paper,Prototyping Reconfigurable RRAM-Based AI Accelerators Using the RISC-V Ecosystem and Digital Twins,Markus Fritscher; Alessandro Veronesi; Andrea Baroni; Jianan Wen; Thorsten Spätling; Mamathamba Kalishettyhalli Mahadevaiah; Norbert Herfurth; Eduardo Pérez; Markus Ulbricht; Marc Reichenbach; Amelie Hagelauer; Milos Krstic,,,riscvhpc2023.txt
+1,2023,paper,Optimization of the FFT Algorithm on RISC-V CPUs,Xiang Zhao; Xianyi Zhang; Yiwei Zhang,,,riscvhpc2023.txt
+1,2023,paper,Software Development Vehicles to Enable Extended and Early Co-design: A RISC-V and HPC Case of Study,Filippo Mantovani; Pablo Vizcaino; Fabio Banchelli; Marta Garcia-Gasulla; Roger Ferrer; Georgios Ieronymakis; Nikolaos Dimou; Vassilis Papaefstathiou; Jesús Labarta,,,riscvhpc2023.txt
+1,2023,paper,Evaluation of HPC Workloads Running on Open-Source RISC-V Hardware,Luc Berger-Vergiat; Suma George Cardwell; Ben Feinberg; Simon D. Hammond; Clayton Hughes; Michael J. Levenhagen; Kevin T. Pedretti,,,riscvhpc2023.txt
+1,2023,paper,Accelerating Neural Networks Using Open Standard Software on RISC-V,Kumudha Narasimhan; Mehdi Goli,,,riscvhpc2023.txt
+2,2023,paper,Is RISC-V ready for HPC prime-time: Evaluating the 64-core Sophon SG2042 RISC-V CPU,Nick Brown; Maurice Jamieson; Joseph K. L. Lee; Paul Wang,,,riscvhpc2023b.txt
+2,2023,paper,Evaluating HPX and Kokkos on RISC-V using an astrophysics application Octo-Tiger,Patrick Diehl; Gregor Daiß; Steven R. Brandt; Alireza Kheirkhahan; Hartmut Kaiser; Christopher Taylor; John Leidel,,,riscvhpc2023b.txt
+2,2023,paper,Challenges and Opportunities in the Co-design of Convolutions and RISC-V Vector Processors,Sonia Rani Gupta; Nikela Papadopoulou; Miquel Pericàs,,,riscvhpc2023b.txt
+2,2023,paper,Automatic Generation of Micro-kernels for Performance Portability of Matrix Multiplication on RISC-V Vector Processors,Francisco D. Igual; Luis Piñuel; Sandra Catalán; Héctor Martínez; Adrián Castelló; Enrique S. Quintana-Ortí,,,riscvhpc2023b.txt
+2,2023,paper,Short Reasons for Long Vectors in HPC CPUs: A Study Based on RISC-V,Pablo Vizcaino; Georgios Ieronymakis; Nikolaos Dimou; Vassilis Papaefstathiou; Jesús Labarta; Filippo Mantovani,,,riscvhpc2023b.txt
+2,2023,paper,An Empirical Comparison of the RISC-V and AArch64 Instruction Sets,Daniel Weaver; Simon McIntosh-Smith,,,riscvhpc2023b.txt
+4,2024,paper,Preparing to Hit the Ground Running: Adding RISC-V Support to EESSI,Julian Morillo; Caspar van Leeuwen; Bob Dröge; Kenneth Hoste; Lara Peeters; Thomas Röblitz; Alan O'Cais,,,riscvhpc2024b.txt
+4,2024,paper,Scaling an Augmented RISC-V Processor Design with High-Level Synthesis,Johannes Schoder; H. Martin Bücker,,,riscvhpc2024b.txt
+4,2024,paper,Performance Analysis of BERT on RISC-V Processors with SIMD Units,Héctor Martínez; Sandra Catalán; Carlos García; Francisco D. Igual; Rafael Rodríguez-Sánchez; Adrián Castelló; Enrique S. Quintana-Ortí,,,riscvhpc2024b.txt
+4,2024,paper,Integrating RISC-V SIMT and Scalar Cores: Loosely to Tightly Coupled,Sooraj Chetput; Anusuya Nallathambi; Spencer Bowles; Justin Cambridge; Alex Chitsazzadeh; Gagan Gundala; Zengxiang Han; Johnathan Hong; Guilliame Hu; Ronit Nallagatla; Ansh Patel; Khoi Pham; Abinands Ramshanker; Htet Yan; Fangling Zhang; Zach Lagpacan; Clayton Hughes; Kevin T. Pedretti; Mark Johnson; Timothy G. Rogers,,,riscvhpc2024b.txt
+4,2024,paper,Performance Characterisation of the 64-Core SG2042 RISC-V CPU for HPC,Nick Brown; Maurice Jamieson,,,riscvhpc2024b.txt
+5,2024,invited,Why I chose to build Esperanto's AI and HPC accelerator around RISC-V,Dave Ditzel,,,riscvhpc2024c.txt
+5,2024,talk,Vendor talk: InspireSemi,Doug Norton,,,riscvhpc2024c.txt
+5,2024,talk,Vendor talk: Tenstorrent,Felix Leclair,,,riscvhpc2024c.txt
+5,2024,talk,HPC from the RISC-V International perspective,Jeff Scheel,,,riscvhpc2024c.txt
+5,2024,talk,Vendor talk: E4 Computer Engineering,Daniele Gregori,,,riscvhpc2024c.txt
+5,2024,paper,Development of Fedora Linux Distribution for RISC-V (RV64G) Architecture,Surendra Billa; Arif Badar; Rushikesh Jadhav; Yogeshwar Sonawane; Sanjay Wandhekar,,,riscvhpc2024c.txt
+5,2024,paper,Accelerating stencils on the Tenstorrent Grayskull RISC-V accelerator,Nick Brown; Ryan Barton,,,riscvhpc2024c.txt
+5,2024,paper,Preparing for HPC on RISC-V: Examining Vectorization and Distributed Performance of an Astrophysics Application with HPX and Kokkos,Patrick Diehl; Panagiotis Syskakis; Gregor Daiß; Steven R. Brandt; Alireza Kheirkhahan; Srinivas Yadav Singanaboina; Dominic Marcello; Chris Taylor; John Leidel; Hartmut Kaiser,,,riscvhpc2024c.txt
+5,2024,paper,Web-Based Simulator of Superscalar RISC-V Processors,Jirí Jaros; Michal Majer; Jakub Horky; Jan Vavra,,,riscvhpc2024c.txt
+5,2024,paper,Top-Down Microarchitecture Analysis Approximation Based on Performance Counter Architecture for SiFive RISC-V Processors,Chan-Yu Mou; Chao-Chieh Hsiao; Jerry Chou,,,riscvhpc2024c.txt
+6,2025,paper,Streamlining Fedora Linux Distributions for RISC-V: A Scalable and Automated Approach,Surendra Billa; Arif Badar; Rushikesh Jadhav; Yogeshwar Sonawane; Sanjay Wandhekar,,,riscvhpc2025.txt
+6,2025,paper,Evaluating RISC-V Processor as an Alternative for High Performance Computing,Aniket P. Garade; Ashish Bisht; Deepika H. V; Haribabu P; S. A. Kumar; S. D. Sudarsan,,,riscvhpc2025.txt
+6,2025,paper,Evaluation of RVV-Enabled COTS Platforms with Matrix Multiplication and Exo,Adrián Castelló; Héctor Martínez; Sandra Catalán; Francisco D. Igual; Enrique S. Quintana-Ortí,,,riscvhpc2025.txt
+6,2025,paper,Advancing the RISC-V Performance Simulation Ecosystem with Data Prefetching,Luís Crespo; Nuno Neves; Pedro Tomás; Nuno Roma,,,riscvhpc2025.txt
+6,2025,paper,RISC-V in HPC: a Look Into Tools for Performance Monitoring,Fabio Banchelli; Rafel Albert Bros Esqueu; Tiago Rocha; Nuno Roma; Pedro Tomás; Nuno Neves; Filippo Mantovani,,,riscvhpc2025.txt
+6,2025,paper,Monte Cimone v2: HPC RISC-V Cluster Evaluation and Optimization,Emanuele Venieri; Simone Manoni; Gabriele Ceccolini; Giacomo Madella; Federico Ficarelli; Daniele Gregori; Andrea Acquaviva; Luca Benini; Andrea Bartolini,,,riscvhpc2025.txt
+6,2025,paper,"Parallel FFTW on RISC-V: A Comparative Study Including OpenMP, MPI, and HPX",Alexander Strack; Christopher Taylor; Dirk Pflüger,,,riscvhpc2025.txt
+6,2025,paper,Exploring Fast Fourier Transforms on the Tenstorrent Wormhole,Nick Brown; Jake Davies; Felix Le Clair,,,riscvhpc2025.txt
+7,2025,invited,Cuzco from Open-source to a High Performance Computing CPU Design,Shashank Nemawarkar,,,riscvhpc2025b.txt
+7,2025,paper,Is RISC-V ready for High Performance Computing? An evaluation of the Sophon SG2044,Nick Brown,,,riscvhpc2025b.txt
+7,2025,paper,Accelerating Gravitational N-Body Simulations Using the RISC-V-Based Tenstorrent Wormhole,Jenny Lynn Almerol; Elisabetta Boella; Mario Spera; Daniele Gregori,,,riscvhpc2025b.txt
+7,2025,paper,Enabling the syscall_intercept library for RISC-V,Petar Andric; Ramon Nou; Aaron Call; Guillem Senabre,,,riscvhpc2025b.txt
+7,2025,paper,Bridging Simulation and Silicon: A Study of RISC-V Hardware and FireSim Simulation,Atanu Barai; Kamalavasan Kamalakkannan; Patrick Diehl; Maxim Moraru; Jered Dominguez-Trujillo; Howard Pritchard; Nandakishore Santhi; Farzad Fatollahi-Fard; Galen M. Shipman,,,riscvhpc2025b.txt
+7,2025,paper,Simulating Hybrid Analog + RISC-V Systems for HPC Applications,Cameron Durbin; Jacob Flores; Thomas Weatherly; Ben Feinberg,,,riscvhpc2025b.txt
+7,2025,paper,"Dyninst on the RISC-V: Binary Instrumentation in Support of Performance, Debugging, and Other Tools",Cheng-Hsun Angus He; Ronak Chauhan; James A. Kupsch; Hsuan-Heng Wu; Barton P. Miller,,,riscvhpc2025b.txt
+7,2025,paper,RISC-V Vectorization Coverage for HPC: A TSVC-Based Analysis,Hung-Ming Lai; Pei-Hung Lin; Maya B. Gokhale; Ivy Peng; Hiren D. Patel; Jenq-Kuen Lee,,,riscvhpc2025b.txt
+7,2025,paper,A RISC-V Vector Extension for Multi-word Arithmetic,Yunhao Lan; Larry Tang; Naifeng Zhang; Youngjin Eum; James C. Hoe; Franz Franchetti,,,riscvhpc2025b.txt
+7,2025,paper,Assessing a RISC-V Accelerator for Cross-Section Lookup in Chipyard,Andrew Ledbetter; Kazutomo Yoshii; John R. Tramm,,,riscvhpc2025b.txt
+7,2025,paper,IzhiRISC-V - a RISC-V-based Processor with Custom ISA Extension for Spiking Neuron Networks Processing with Izhikevich Neurons,Wiktor Jan Szczerek; Artur Podobas,,,riscvhpc2025b.txt
