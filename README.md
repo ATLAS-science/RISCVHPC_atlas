@@ -1,6 +1,6 @@
 # RISC-V HPC Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/RISCVHPC_atlas/**
+**Open the atlas: https://atlas-science.github.io/RISCVHPC_atlas/**
 
 A map of the people of **RISC-V HPC, the International Workshop on RISC-V for HPC**: a workshop on using the open RISC-V processor design in supercomputers.
 

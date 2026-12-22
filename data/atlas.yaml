@@ -3,8 +3,8 @@ id: riscvhpc
 short: "RISC-V HPC"
 name: "International Workshop on RISC-V for HPC"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/RISCVHPC_atlas
-site: https://zebozebo702.github.io/RISCVHPC_atlas/
+repo: https://github.com/ATLAS-science/RISCVHPC_atlas
+site: https://atlas-science.github.io/RISCVHPC_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at RISC-V HPC, the International Workshop on RISC-V for HPC:
   a workshop on using the open RISC-V processor design in supercomputers. It began in 2023 with ISC in Hamburg and has met three times a year since: with HPC Asia in January, ISC in the spring and SC in November.
